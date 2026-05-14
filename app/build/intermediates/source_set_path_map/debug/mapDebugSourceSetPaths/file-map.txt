@@ -1,0 +1,60 @@
+com.example.manekelsa.app-runtime-saveable-release-0 C:\Users\srava\.gradle\caches\transforms-4\02c89eb98d1c13eea3f7b992381dccf5\transformed\runtime-saveable-release\res
+com.example.manekelsa.app-lifecycle-viewmodel-savedstate-2.8.5-1 C:\Users\srava\.gradle\caches\transforms-4\03fa5c835e033d41ebee7fc30231c578\transformed\lifecycle-viewmodel-savedstate-2.8.5\res
+com.example.manekelsa.app-ui-tooling-data-release-2 C:\Users\srava\.gradle\caches\transforms-4\09d21b24f6fe131ba2b6f70c983a68e9\transformed\ui-tooling-data-release\res
+com.example.manekelsa.app-ui-tooling-preview-release-3 C:\Users\srava\.gradle\caches\transforms-4\0e779b384f787f8ad27529c77a3b3e90\transformed\ui-tooling-preview-release\res
+com.example.manekelsa.app-runtime-release-4 C:\Users\srava\.gradle\caches\transforms-4\11922e23add9d5c1e6798d8e87519bde\transformed\runtime-release\res
+com.example.manekelsa.app-foundation-release-5 C:\Users\srava\.gradle\caches\transforms-4\12261a8f20ba7d970d1b74d6664b8fbb\transformed\foundation-release\res
+com.example.manekelsa.app-ui-tooling-release-6 C:\Users\srava\.gradle\caches\transforms-4\171a594cc3a85b2bbe4573c1b04eda04\transformed\ui-tooling-release\res
+com.example.manekelsa.app-lifecycle-livedata-2.8.5-7 C:\Users\srava\.gradle\caches\transforms-4\19e5fb37e2dd7bd8816c0ed68aff2cbf\transformed\lifecycle-livedata-2.8.5\res
+com.example.manekelsa.app-lifecycle-runtime-ktx-release-8 C:\Users\srava\.gradle\caches\transforms-4\20f9e0b09b068210c4ce383cc90f3325\transformed\lifecycle-runtime-ktx-release\res
+com.example.manekelsa.app-activity-1.9.2-9 C:\Users\srava\.gradle\caches\transforms-4\25136395b691695d705f9cf7b6d32bd6\transformed\activity-1.9.2\res
+com.example.manekelsa.app-customview-poolingcontainer-1.0.0-10 C:\Users\srava\.gradle\caches\transforms-4\25d079008f98532f0cce9877e68b7b94\transformed\customview-poolingcontainer-1.0.0\res
+com.example.manekelsa.app-savedstate-ktx-1.2.1-11 C:\Users\srava\.gradle\caches\transforms-4\26607618ef9519b38f396086255c0822\transformed\savedstate-ktx-1.2.1\res
+com.example.manekelsa.app-material3-release-12 C:\Users\srava\.gradle\caches\transforms-4\2ab2276654a97fe4336d4be8c90d5269\transformed\material3-release\res
+com.example.manekelsa.app-material-icons-extended-release-13 C:\Users\srava\.gradle\caches\transforms-4\2cd6f79125299c05343360277355cb26\transformed\material-icons-extended-release\res
+com.example.manekelsa.app-lifecycle-livedata-core-ktx-2.8.5-14 C:\Users\srava\.gradle\caches\transforms-4\3030a3cd87b6ba4401dc5fc215675c0a\transformed\lifecycle-livedata-core-ktx-2.8.5\res
+com.example.manekelsa.app-ui-unit-release-15 C:\Users\srava\.gradle\caches\transforms-4\34b3ce920738459e5b8683da1ed5c974\transformed\ui-unit-release\res
+com.example.manekelsa.app-profileinstaller-1.3.1-16 C:\Users\srava\.gradle\caches\transforms-4\35be0532e9c9ad707a1548ee3a3cd148\transformed\profileinstaller-1.3.1\res
+com.example.manekelsa.app-lifecycle-viewmodel-release-17 C:\Users\srava\.gradle\caches\transforms-4\36fa78a343baed8f91f614479beae123\transformed\lifecycle-viewmodel-release\res
+com.example.manekelsa.app-navigation-common-2.8.1-18 C:\Users\srava\.gradle\caches\transforms-4\39882d220e95622f762bdf9725ac1b3c\transformed\navigation-common-2.8.1\res
+com.example.manekelsa.app-animation-release-19 C:\Users\srava\.gradle\caches\transforms-4\3b13a7fc12f407850f16cb349da24466\transformed\animation-release\res
+com.example.manekelsa.app-lifecycle-viewmodel-compose-release-20 C:\Users\srava\.gradle\caches\transforms-4\4541626a7f44e6035ea1bb36cdf09b15\transformed\lifecycle-viewmodel-compose-release\res
+com.example.manekelsa.app-ui-text-release-21 C:\Users\srava\.gradle\caches\transforms-4\4ab6dfbb9164af9c673491762349eb7e\transformed\ui-text-release\res
+com.example.manekelsa.app-savedstate-1.2.1-22 C:\Users\srava\.gradle\caches\transforms-4\50af11ec51f3d53269335da2e6c39c30\transformed\savedstate-1.2.1\res
+com.example.manekelsa.app-material-icons-core-release-23 C:\Users\srava\.gradle\caches\transforms-4\511e30d71fad43c7aa92c9cb9b6ba580\transformed\material-icons-core-release\res
+com.example.manekelsa.app-activity-compose-1.9.2-24 C:\Users\srava\.gradle\caches\transforms-4\57b4d4e73c9c43c8357a718ff813555f\transformed\activity-compose-1.9.2\res
+com.example.manekelsa.app-lifecycle-livedata-core-2.8.5-25 C:\Users\srava\.gradle\caches\transforms-4\5c5f5158dee5dc727a100a61746cd7d3\transformed\lifecycle-livedata-core-2.8.5\res
+com.example.manekelsa.app-navigation-common-ktx-2.8.1-26 C:\Users\srava\.gradle\caches\transforms-4\6acf00bc86548d6177ed01478b533b69\transformed\navigation-common-ktx-2.8.1\res
+com.example.manekelsa.app-annotation-experimental-1.4.1-27 C:\Users\srava\.gradle\caches\transforms-4\6ea617a258fa0a3af28486a30ed25787\transformed\annotation-experimental-1.4.1\res
+com.example.manekelsa.app-lifecycle-process-2.8.5-28 C:\Users\srava\.gradle\caches\transforms-4\7784e11381afd1c5056447ab8cadcce5\transformed\lifecycle-process-2.8.5\res
+com.example.manekelsa.app-navigation-runtime-2.8.1-29 C:\Users\srava\.gradle\caches\transforms-4\78814e8e3bbc2dac8dc5eb698b5aa2d5\transformed\navigation-runtime-2.8.1\res
+com.example.manekelsa.app-ui-release-30 C:\Users\srava\.gradle\caches\transforms-4\7fd2456c35ca40c1688067ef2ca7fd01\transformed\ui-release\res
+com.example.manekelsa.app-graphics-path-1.0.1-31 C:\Users\srava\.gradle\caches\transforms-4\8365454a2c453eb2aa54f14631272157\transformed\graphics-path-1.0.1\res
+com.example.manekelsa.app-core-1.13.1-32 C:\Users\srava\.gradle\caches\transforms-4\86d139a0de0560a1a2e026d7936fd794\transformed\core-1.13.1\res
+com.example.manekelsa.app-activity-ktx-1.9.2-33 C:\Users\srava\.gradle\caches\transforms-4\87a17122c3da91988c4ad62e39d48622\transformed\activity-ktx-1.9.2\res
+com.example.manekelsa.app-lifecycle-runtime-compose-release-34 C:\Users\srava\.gradle\caches\transforms-4\8f867e4928183293a4fdf66dd597b2e1\transformed\lifecycle-runtime-compose-release\res
+com.example.manekelsa.app-material-ripple-release-35 C:\Users\srava\.gradle\caches\transforms-4\96f1eda982cebd70508dc1fa300bc6c4\transformed\material-ripple-release\res
+com.example.manekelsa.app-navigation-compose-2.8.1-36 C:\Users\srava\.gradle\caches\transforms-4\97fd0fc2c082a86e87e904ff72ad856f\transformed\navigation-compose-2.8.1\res
+com.example.manekelsa.app-foundation-layout-release-37 C:\Users\srava\.gradle\caches\transforms-4\9ad0a340b6c2f6af0f34aa9c04b7be3c\transformed\foundation-layout-release\res
+com.example.manekelsa.app-lifecycle-viewmodel-ktx-2.8.5-38 C:\Users\srava\.gradle\caches\transforms-4\a28370bea0414e911dff6ab276da7243\transformed\lifecycle-viewmodel-ktx-2.8.5\res
+com.example.manekelsa.app-animation-core-release-39 C:\Users\srava\.gradle\caches\transforms-4\a4522389b83156416f57b0ed93da7a63\transformed\animation-core-release\res
+com.example.manekelsa.app-emoji2-1.3.0-40 C:\Users\srava\.gradle\caches\transforms-4\a5b1ddb4dd34aceeb2b802e969e6092c\transformed\emoji2-1.3.0\res
+com.example.manekelsa.app-material-release-41 C:\Users\srava\.gradle\caches\transforms-4\b3833af482427a79c8167227b49f767c\transformed\material-release\res
+com.example.manekelsa.app-lifecycle-runtime-release-42 C:\Users\srava\.gradle\caches\transforms-4\b9829aa8da64415b3a5b997be660dbd4\transformed\lifecycle-runtime-release\res
+com.example.manekelsa.app-play-services-basement-18.3.0-43 C:\Users\srava\.gradle\caches\transforms-4\bef41bd716cfd8da143f9ab04fa4424d\transformed\play-services-basement-18.3.0\res
+com.example.manekelsa.app-ui-util-release-44 C:\Users\srava\.gradle\caches\transforms-4\c786702f99a02954a3429cd3927574bd\transformed\ui-util-release\res
+com.example.manekelsa.app-core-ktx-1.13.1-45 C:\Users\srava\.gradle\caches\transforms-4\c9a18756168c4a7ab0cf997e2910e84c\transformed\core-ktx-1.13.1\res
+com.example.manekelsa.app-play-services-base-18.0.1-46 C:\Users\srava\.gradle\caches\transforms-4\cdfedde4d0cb084034cefe5106a79a39\transformed\play-services-base-18.0.1\res
+com.example.manekelsa.app-ui-geometry-release-47 C:\Users\srava\.gradle\caches\transforms-4\d3dd64501774ce27e3c3e80480d75d23\transformed\ui-geometry-release\res
+com.example.manekelsa.app-ui-graphics-release-48 C:\Users\srava\.gradle\caches\transforms-4\e4fd13d64b5f936994a6d5e15e1cd64c\transformed\ui-graphics-release\res
+com.example.manekelsa.app-core-runtime-2.2.0-49 C:\Users\srava\.gradle\caches\transforms-4\e9dc5e97f7c97f703fac8316d19bbad4\transformed\core-runtime-2.2.0\res
+com.example.manekelsa.app-navigation-runtime-ktx-2.8.1-50 C:\Users\srava\.gradle\caches\transforms-4\efc28bfb800bc2c99f2705a8e09d8946\transformed\navigation-runtime-ktx-2.8.1\res
+com.example.manekelsa.app-startup-runtime-1.1.1-51 C:\Users\srava\.gradle\caches\transforms-4\f9a730f0af47041fd6da89ace290ca84\transformed\startup-runtime-1.1.1\res
+com.example.manekelsa.app-firebase-common-21.0.0-52 C:\Users\srava\.gradle\caches\transforms-4\fa10697f263963146316e2c4ad6fdbc1\transformed\firebase-common-21.0.0\res
+com.example.manekelsa.app-pngs-53 C:\Users\srava\OneDrive\Attachments\Desktop\Documents\New project\app\build\generated\res\pngs\debug
+com.example.manekelsa.app-resValues-54 C:\Users\srava\OneDrive\Attachments\Desktop\Documents\New project\app\build\generated\res\resValues\debug
+com.example.manekelsa.app-packageDebugResources-55 C:\Users\srava\OneDrive\Attachments\Desktop\Documents\New project\app\build\intermediates\incremental\debug\packageDebugResources\merged.dir
+com.example.manekelsa.app-packageDebugResources-56 C:\Users\srava\OneDrive\Attachments\Desktop\Documents\New project\app\build\intermediates\incremental\debug\packageDebugResources\stripped.dir
+com.example.manekelsa.app-debug-57 C:\Users\srava\OneDrive\Attachments\Desktop\Documents\New project\app\build\intermediates\merged_res\debug\mergeDebugResources
+com.example.manekelsa.app-debug-58 C:\Users\srava\OneDrive\Attachments\Desktop\Documents\New project\app\src\debug\res
+com.example.manekelsa.app-main-59 C:\Users\srava\OneDrive\Attachments\Desktop\Documents\New project\app\src\main\res
